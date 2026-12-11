@@ -1,0 +1,8 @@
+defs = "spec/Defs.lean"
+defs_sha256 = "eacabc966444d1e18214c0c65d980fed414f1feda3fadc2c619c3e326d0cc6cc"
+open = []
+statement = """FAB0001.Target"""
+statement_sha256 = "10770504fe6af721ac8012b7d845420b20a4866b63674e3fb373dd98410ae1d1"
+checker = "lean 4.36.0"
+axiom_whitelist = ["propext", "Classical.choice", "Quot.sound"]
+check_cpu_seconds = 150
